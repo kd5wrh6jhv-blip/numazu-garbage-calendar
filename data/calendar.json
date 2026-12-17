@@ -1,0 +1,734 @@
+{
+  "schema_version": 1,
+  "area": "沼津市 志下・山側中通り",
+  "fiscal_year": 2026,
+  "source": "https://www.city.numazu.shizuoka.jp/kurashi/sumai/gomi/dashikata/keikaku2026_pdf/13.pdf",
+  "valid_from": "2026-04-01",
+  "valid_until": "2027-03-31",
+  "collections": [
+    {
+      "date": "2026-04-01",
+      "type": "landfill"
+    },
+    {
+      "date": "2026-04-01",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-04-02",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-04-06",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-04-08",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-04-09",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-04-13",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-04-15",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-04-15",
+      "type": "resource"
+    },
+    {
+      "date": "2026-04-16",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-04-20",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-04-22",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-04-23",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-04-27",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-04-29",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-04-30",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-05-04",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-05-06",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-05-07",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-05-11",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-05-13",
+      "type": "landfill"
+    },
+    {
+      "date": "2026-05-13",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-05-14",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-05-18",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-05-20",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-05-21",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-05-25",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-05-27",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-05-27",
+      "type": "resource"
+    },
+    {
+      "date": "2026-05-28",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-06-01",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-06-03",
+      "type": "landfill"
+    },
+    {
+      "date": "2026-06-03",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-06-04",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-06-08",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-06-10",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-06-11",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-06-15",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-06-17",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-06-17",
+      "type": "resource"
+    },
+    {
+      "date": "2026-06-18",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-06-22",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-06-24",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-06-25",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-06-29",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-07-01",
+      "type": "landfill"
+    },
+    {
+      "date": "2026-07-01",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-07-02",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-07-06",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-07-08",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-07-09",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-07-13",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-07-15",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-07-15",
+      "type": "resource"
+    },
+    {
+      "date": "2026-07-16",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-07-20",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-07-22",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-07-23",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-07-27",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-07-29",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-07-30",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-08-03",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-08-05",
+      "type": "landfill"
+    },
+    {
+      "date": "2026-08-05",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-08-06",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-08-10",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-08-12",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-08-17",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-08-19",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-08-19",
+      "type": "resource"
+    },
+    {
+      "date": "2026-08-20",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-08-24",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-08-26",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-08-27",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-08-31",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-09-02",
+      "type": "landfill"
+    },
+    {
+      "date": "2026-09-02",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-09-03",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-09-07",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-09-09",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-09-10",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-09-14",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-09-16",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-09-16",
+      "type": "resource"
+    },
+    {
+      "date": "2026-09-17",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-09-21",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-09-23",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-09-24",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-09-28",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-09-30",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-10-01",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-10-05",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-10-07",
+      "type": "landfill"
+    },
+    {
+      "date": "2026-10-07",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-10-08",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-10-12",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-10-14",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-10-15",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-10-19",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-10-21",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-10-21",
+      "type": "resource"
+    },
+    {
+      "date": "2026-10-22",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-10-26",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-10-28",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "landfill"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-11-11",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-11-16",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-11-18",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-11-18",
+      "type": "resource"
+    },
+    {
+      "date": "2026-11-19",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-11-23",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-11-25",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-11-26",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "landfill"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "resource"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "burnable"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "plastic"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-01-04",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-01-06",
+      "type": "landfill"
+    },
+    {
+      "date": "2027-01-06",
+      "type": "plastic"
+    },
+    {
+      "date": "2027-01-07",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-01-11",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-01-13",
+      "type": "plastic"
+    },
+    {
+      "date": "2027-01-14",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-01-18",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-01-20",
+      "type": "plastic"
+    },
+    {
+      "date": "2027-01-20",
+      "type": "resource"
+    },
+    {
+      "date": "2027-01-21",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-01-25",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-01-27",
+      "type": "plastic"
+    },
+    {
+      "date": "2027-01-28",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-02-01",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-02-03",
+      "type": "landfill"
+    },
+    {
+      "date": "2027-02-03",
+      "type": "plastic"
+    },
+    {
+      "date": "2027-02-04",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-02-08",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-02-10",
+      "type": "plastic"
+    },
+    {
+      "date": "2027-02-11",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-02-15",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-02-17",
+      "type": "plastic"
+    },
+    {
+      "date": "2027-02-17",
+      "type": "resource"
+    },
+    {
+      "date": "2027-02-18",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-02-22",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-02-24",
+      "type": "plastic"
+    },
+    {
+      "date": "2027-02-25",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-03-01",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-03-03",
+      "type": "landfill"
+    },
+    {
+      "date": "2027-03-03",
+      "type": "plastic"
+    },
+    {
+      "date": "2027-03-04",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-03-08",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-03-10",
+      "type": "plastic"
+    },
+    {
+      "date": "2027-03-11",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-03-15",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-03-17",
+      "type": "plastic"
+    },
+    {
+      "date": "2027-03-17",
+      "type": "resource"
+    },
+    {
+      "date": "2027-03-18",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-03-22",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-03-24",
+      "type": "plastic"
+    },
+    {
+      "date": "2027-03-25",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-03-29",
+      "type": "burnable"
+    },
+    {
+      "date": "2027-03-31",
+      "type": "plastic"
+    }
+  ]
+}
