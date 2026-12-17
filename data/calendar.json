@@ -2,9 +2,16 @@
   "schema_version": 1,
   "area": "沼津市 志下・山側中通り",
   "fiscal_year": 2026,
+  "fiscal_years": [
+    2026
+  ],
   "source": "https://www.city.numazu.shizuoka.jp/kurashi/sumai/gomi/dashikata/keikaku2026_pdf/13.pdf",
+  "sources": [
+    "https://www.city.numazu.shizuoka.jp/kurashi/sumai/gomi/dashikata/keikaku2026_pdf/13.pdf"
+  ],
   "valid_from": "2026-04-01",
   "valid_until": "2027-03-31",
+  "last_checked": "2026-12-17",
   "collections": [
     {
       "date": "2026-04-01",

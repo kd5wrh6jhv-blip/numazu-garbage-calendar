@@ -7,6 +7,9 @@ from collections import Counter
 
 import requests
 import pymupdf
+from discover_calendar import discover_sources, official_url
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 BASE_URL = (
     "https://www.city.numazu.shizuoka.jp/"
@@ -15,8 +18,7 @@ BASE_URL = (
 
 AREA = "志下(山側中通り)"
 WEEKDAYS = "月火水木金土日"
-YEAR = 2026
-URL = BASE_URL + f"keikaku{YEAR}_pdf/13.pdf"
+
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "data" / "calendar.json"
@@ -47,7 +49,7 @@ def get_spans(page):
     return list(set(spans))
 
 
-def parse_pdf(content, year):
+def parse_pdf(content, year, source_url):
     with pymupdf.open(
         stream=content, filetype="pdf"
     ) as doc:
@@ -230,7 +232,7 @@ def parse_pdf(content, year):
         "schema_version": 1,
         "area": "沼津市 志下・山側中通り",
         "fiscal_year": year,
-        "source": URL,
+        "source": source_url,
         "valid_from": start.isoformat(),
         "valid_until": end.isoformat(),
         "collections": events
@@ -238,12 +240,58 @@ def parse_pdf(content, year):
 
 
 def main():
-    print("PDF取得:", URL)
+    sources = discover_sources()
+    calendars = []
 
-    response = requests.get(URL, timeout=30)
-    response.raise_for_status()
+    for year, url in sorted(sources.items()):
+        print("PDF取得:", year, url)
 
-    data = parse_pdf(response.content, YEAR)
+        response = requests.get(url, timeout=30)
+        response.raise_for_status()
+
+        require(
+            official_url(response.url),
+            "公式サイト以外への転送"
+        )
+
+        data = parse_pdf(response.content, year, url)
+        calendars.append(data)
+
+    require(bool(calendars), "収集日程なし")
+
+    events = [
+        event
+        for calendar in calendars
+        for event in calendar["collections"]
+    ]
+
+    events.sort(key=lambda e: (e["date"], e["type"]))
+
+    require(
+        len(events) == len({
+            (e["date"], e["type"]) for e in events
+        }),
+        "収集日程の重複"
+    )
+
+    data = {
+        "schema_version": 1,
+        "area": "沼津市 志下・山側中通り",
+        "fiscal_year": calendars[0]["fiscal_year"],
+        "fiscal_years": [
+            c["fiscal_year"] for c in calendars
+        ],
+        "source": calendars[0]["source"],
+        "sources": [
+            c["source"] for c in calendars
+        ],
+        "valid_from": calendars[0]["valid_from"],
+        "valid_until": calendars[-1]["valid_until"],
+        "last_checked": datetime.now(
+            ZoneInfo("Asia/Tokyo")
+        ).date().isoformat(),
+        "collections": events
+    }
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
 
@@ -255,7 +303,9 @@ def main():
     temp.replace(OUTPUT)
 
     print("JSON生成成功:", OUTPUT)
-    print("合計:", len(data["collections"]), "件")
+    print("対象年度:", data["fiscal_years"])
+    print("有効期限:", data["valid_until"])
+    print("合計:", len(events), "件")
 
 
 if __name__ == "__main__":
